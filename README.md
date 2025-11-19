@@ -9,3 +9,5 @@ Create a new branch is quick and simple.
 dev new change.
 
 dev new new change.
+
+issue-101 sloved bug.
